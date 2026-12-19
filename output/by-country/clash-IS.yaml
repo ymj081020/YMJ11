@@ -36,17 +36,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇸 冰岛 (Iceland) 05 - xiaohe
-  server: 104.16.62.25
-  port: 2095
-  udp: true
-  type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,7 +45,6 @@ proxy-groups:
   - 🇮🇸 冰岛 (Iceland) 02 - xiaohe
   - 🇮🇸 冰岛 (Iceland) 03 - xiaohe
   - 🇮🇸 冰岛 (Iceland) 04 - xiaohe
-  - 🇮🇸 冰岛 (Iceland) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,6 +54,5 @@ proxy-groups:
   - 🇮🇸 冰岛 (Iceland) 02 - xiaohe
   - 🇮🇸 冰岛 (Iceland) 03 - xiaohe
   - 🇮🇸 冰岛 (Iceland) 04 - xiaohe
-  - 🇮🇸 冰岛 (Iceland) 05 - xiaohe
 rules:
 - MATCH,PROXIES
