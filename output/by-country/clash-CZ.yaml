@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: arubcheck2.footballfantasyforum.com
+  server: 81.2.237.88
   port: 8443
   udp: true
   type: vless
